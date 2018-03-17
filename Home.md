@@ -8,3 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+
+### Teste de Software
+ - **[Plano de Teste](./plano-testes)**
+ - [CdT001 – Gerenciar Monografia](./CdT001-NOME-FUNCIONALIDADE)
