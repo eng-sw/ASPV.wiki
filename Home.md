@@ -11,4 +11,4 @@
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
- - [CdT001 – Gerenciar Monografia](./CdT001-NOME-FUNCIONALIDADE)
+ - [CdT001 – Especificação Do Caso De Teste](./CdT001-NOME-FUNCIONALIDADE)
