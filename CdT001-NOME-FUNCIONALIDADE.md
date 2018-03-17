@@ -19,7 +19,7 @@ Descrição da funcionalidade
 
 Qualquer informação/condição necessária ou relevante.
 
-### Cenário 1 - [RNG001](https://github.com/lab-ds/lds-2018-1a-sprint-1/wiki/regras_mensagens#rng001)
+### Cenário 1 - [RNG001](https://github.com/rodrigonoll/req-documentacao/wiki/regras_mensagens#rng001)
 
 ```gherkin
       Given there's a book called "Tips for job interviews" written by "John Smith"
@@ -31,7 +31,7 @@ Qualquer informação/condição necessária ou relevante.
         And Book 2 has the title "Mama look I'm a rock star"
 ```
 
-### Cenário 2 - [RNG001](https://github.com/lab-ds/lds-2018-1a-sprint-1/wiki/regras_mensagens#rng001), [RNG002](https://github.com/lab-ds/lds-2018-1a-sprint-1/wiki/regras_mensagens#rng002)
+### Cenário 2 - [RNG001](https://github.com/rodrigonoll/req-documentacao/wiki/regras_mensagens#rng001), [RNG002](https://github.com/rodrigonoll/req-documentacao/wiki/regras_mensagens#rng002)
 
 ```gherkin
       Given there's a book called "Tips for job interviews" written by "John Smith"
