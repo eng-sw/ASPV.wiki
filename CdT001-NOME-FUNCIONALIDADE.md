@@ -4,13 +4,14 @@ Descrição da funcionalidade
 
 ## Caso de Uso
 
-- [CdU00X – Nome do Caso de Uso](./CdU00X---Nome Caso de Uso)
+- [CdU00X – Nome do Caso de Uso](https://github.com/rodrigonoll/req-documentacao/wiki/CdU001%E2%80%93EspecificacaoDoCasoDeUso) 
+
 
 
 ## Regras de Negócio ou Critérios de Aceitação
 
-- [RNG001](https://github.com/lab-ds/lds-2018-1a-sprint-1/wiki/regras_mensagens#rng001)
-- [RNG002](https://github.com/lab-ds/lds-2018-1a-sprint-1/wiki/regras_mensagens#rng002)
+- [RNG001](https://github.com/rodrigonoll/req-documentacao/wiki/regras_mensagens#rng001)
+- [RNG002](https://github.com/rodrigonoll/req-documentacao/wiki/regras_mensagens#rng002)
 
 ...
 
