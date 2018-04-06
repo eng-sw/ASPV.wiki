@@ -1,5 +1,7 @@
 # CdU001 - Especificação do Caso de Uso
 
+<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
+
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
