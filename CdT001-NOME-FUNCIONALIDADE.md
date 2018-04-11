@@ -1,6 +1,13 @@
 # CdT001 - Título da Funcionalidade
 
-Descrição da funcionalidade
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+|1.0||
+
+## Descrição da funcionalidade
+Resumo da funcionalidade
 
 ## Caso de Uso
 
