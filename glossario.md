@@ -1,5 +1,12 @@
 # Glossário  
 
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+|1.0||
+
+
 ## 1. Informações Gerais  
 <sub> _Este documento apresenta um grupo de conceitos e suas definições._ </sub>  
 
