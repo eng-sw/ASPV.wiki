@@ -1,5 +1,11 @@
 # CdU001 - Especificação do Caso de Uso
 
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+|1.0||
+
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
 **Resumo**: resumo do caso de uso.  
