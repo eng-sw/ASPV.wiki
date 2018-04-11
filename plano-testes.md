@@ -1,4 +1,9 @@
 # Plano de Teste  
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+|1.0||
   
 ## 1. Objetivo  
 Este plano de teste suporta as atividades de teste para o desenvolvimento do presente sistema de informação e possui os seguintes objetivos:
