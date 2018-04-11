@@ -15,6 +15,8 @@ Data|Versão|Descrição|Autor
 
 ### Conceito 1  
 Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.  
+* **Sinônimos**: sinônimo1, sinônimo 2,
+* **Referência**: [Site oficial](http://www.canoas.ifrs.edu.br) 
 
 ### Conceito 2  
 Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.
