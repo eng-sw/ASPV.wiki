@@ -1,4 +1,9 @@
 # Documento de Visão  
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+|1.0||
   
 ## 1. Objetivo  
 _O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
